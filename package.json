@@ -1,0 +1,39 @@
+{
+  "name": "warehouse-simulation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "bridge": "node --env-file-if-exists=.env.local --experimental-strip-types server/bridge.mjs",
+    "tasks": "node --env-file-if-exists=.env.local --experimental-strip-types scripts/tasks.mjs",
+    "generate:proto": "node scripts/generate-proto.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "test:browser": "node tests/browser-smoke.mjs",
+    "test:live": "node --env-file-if-exists=.env.local --experimental-strip-types tests/live-rabbitmq.mjs",
+    "build": "npm run typecheck && vite build",
+    "build:demo": "npm run build -- --mode hosted-demo --base ./",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "2.17.0",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "amqplib": "2.4.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0",
+    "ws": "8.23.0"
+  },
+  "devDependencies": {
+    "@bufbuild/protoc-gen-es": "2.17.0",
+    "@playwright/test": "1.65.1",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "protoc": "36.2.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.0"
+  }
+}

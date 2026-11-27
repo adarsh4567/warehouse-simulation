@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+/PHASE_1_IMPLEMENTATION_PLAN.md
+
+# The simulator uses only the telemetry schema dependency tree.
+/protobuf/ros/**
+!/protobuf/ros/geometry_msgs/
+!/protobuf/ros/geometry_msgs/Point.proto
+!/protobuf/ros/geometry_msgs/Pose.proto
+!/protobuf/ros/geometry_msgs/PoseWithCovariance.proto
+!/protobuf/ros/geometry_msgs/Quaternion.proto
+!/protobuf/ros/geometry_msgs/Twist.proto
+!/protobuf/ros/geometry_msgs/TwistWithCovariance.proto
+!/protobuf/ros/geometry_msgs/Vector3.proto
+!/protobuf/ros/nav_msgs/
+!/protobuf/ros/nav_msgs/Odometry.proto
+!/protobuf/ros/seven_robotics_msgs/
+!/protobuf/ros/seven_robotics_msgs/Battery.proto
+!/protobuf/ros/std_msgs/
+!/protobuf/ros/std_msgs/Header.proto
+!/protobuf/ros/telemetry/
+!/protobuf/ros/telemetry/Battery.proto
+!/protobuf/ros/telemetry/Odometry.proto

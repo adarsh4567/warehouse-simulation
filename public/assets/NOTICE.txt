@@ -1,0 +1,31 @@
+Warehouse lighting and floor textures are from Poly Haven and are licensed CC0 1.0.
+
+Empty Warehouse 01, 1K HDRI
+https://polyhaven.com/a/empty_warehouse_01
+
+Concrete Floor Worn 001, 1K diffuse, roughness and normal JPGs
+https://polyhaven.com/a/concrete_floor_worn_001
+
+License: https://polyhaven.com/license
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+The following models are from tevy and are licensed CC0 1.0:
+Road Worker, v1 LOD0: https://tevy.dev/models/road-worker
+Forklift, v1 LOD1: https://tevy.dev/models/forklift
+CNC Machine Set, v1 LOD1: https://tevy.dev/models/cnc-machine-set
+Tool Chest and Bench, v1 LOD1: https://tevy.dev/models/tool-chest-bench
+Industrial Robot Arm, v1 LOD1: https://tevy.dev/models/robot-arm
+Roller Conveyor Straight, v1 LOD1: https://tevy.dev/models/conveyor-roller-straight
+Steel Pallet Rack, v1 LOD1: https://tevy.dev/models/steel-pallet-rack
+Wrapped Pallet Load, v1 LOD0: https://tevy.dev/models/wrapped-pallet-load
+
+Kenney models, CC0 1.0, bundled as self-contained GLB files:
+Truck and Delivery, with a modified blue vehicle palette: https://kenney.nl/assets/car-kit
+Computer Screen, Computer Keyboard, Desk Chair and Cardboard Box Open: https://kenney.nl/assets/furniture-kit
+GLB distribution: https://github.com/Hidencod/tge-assets (packs/car-kit and packs/furniture-kit)
+
+The Basis Universal transcoder bundled by Three.js is licensed Apache 2.0.
+https://github.com/BinomialLLC/basis_universal
+See basis/LICENSE.txt.
+
+The AMR and APT visuals and the configurable facility shell are original to this demo.
