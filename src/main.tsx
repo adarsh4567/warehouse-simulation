@@ -89,7 +89,7 @@ function App() {
     setTracking(current => current.enabled ? { enabled: true, robot } : current)
   }))
   const [clock] = useState<ClockView>(() => ({ alpha: 0 }))
-  const [view, setView] = useState<PresentationView>({ mode: 'overview', reset: 0 })
+  const [view, setView] = useState<PresentationView>({ mode: 'operations', reset: 0 })
   const [ready, setReady] = useState(false)
   const [paused, setPaused] = useState(false)
   const [fullscreen, setFullscreen] = useState(false)

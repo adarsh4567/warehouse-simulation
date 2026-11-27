@@ -80,8 +80,7 @@ try {
   assert.deepEqual(parked.message.Twist.Twist.Angular, { X: 0, Y: 0, Z: 0 })
 
   const screenshotDir = process.env.DEMO_SCREENSHOTS
-  assert.equal(await page.getByRole('button', { name: 'Overview', exact: true }).getAttribute('aria-pressed'), 'true')
-  await page.getByRole('button', { name: 'Operations', exact: true }).click()
+  assert.equal(await page.getByRole('button', { name: 'Operations', exact: true }).getAttribute('aria-pressed'), 'true')
   if (screenshotDir) await page.screenshot({ path: resolve(screenshotDir, 'warehouse-operations.png') })
   const storage = page.getByRole('button', { name: 'AS/RS racks', exact: true })
   await storage.click()

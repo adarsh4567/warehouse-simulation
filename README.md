@@ -11,7 +11,7 @@ npm ci --ignore-scripts
 npm run dev
 ```
 
-Open the local URL printed by Vite. **Overview** opens on the whole facility and its loading apron. Choose **AS/RS racks** for the four-way shuttles, **Transfers** for the pallet-to-tote handoff, or **Operations** for a closer look at assembly. Left-drag to orbit, right-drag or Shift + left-drag to pan in any screen direction, and scroll to zoom toward the pointer. On touch screens, drag with one finger to orbit, drag with two fingers to pan, and pinch to zoom.
+Open the local URL printed by Vite. The warehouse opens in **Operations** for a closer look at assembly. Choose **Overview** for the whole facility and loading apron, **AS/RS racks** for the four-way shuttles, or **Transfers** for the pallet-to-tote handoff. Left-drag to orbit, right-drag or Shift + left-drag to pan in any screen direction, and scroll to zoom toward the pointer. On touch screens, drag with one finger to orbit, drag with two fingers to pan, and pinch to zoom.
 
 ## Manufacturing scenario
 
